@@ -24,6 +24,9 @@ import { Ctrl, CtrlCollection, CtrlType, CtrlStates }  from "@yuigoto/ctrl";
 let control = new Ctrl(),
     collection = new CtrlCollection();
 
+control.type = CtrlType.DEFAULT;
+control.state = CtrlStates.NORMAL;
+
 collection.add(control);
 
 ...
