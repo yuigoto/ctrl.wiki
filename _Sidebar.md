@@ -1,4 +1,4 @@
-- **[Home](https://github.com/yuigoto/abst/wiki/)**
+- **[Home](https://github.com/yuigoto/ctrl/wiki/)**
 - **Classes**
   * [Ctrl][Ctrl]
   * [CtrlCollection][CtrlCollection]
